@@ -1,1 +1,1 @@
-Welcome to the AdminGuide wiki!
+Voice kit 관리자 메뉴얼
